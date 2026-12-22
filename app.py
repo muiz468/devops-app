@@ -42,7 +42,7 @@ def index():
 
 @app.route("/health")
 def health():
-    return jsonify(status="okay")
+    return jsonify(status="ok")
 
 
 @app.route("/work")
